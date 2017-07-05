@@ -23,4 +23,4 @@ por usuários. Dessa forma há a necessidade de desenvolver a capacidade de CRUD
 
 ## Arquitetura
 
-![](./images/arq.png)
+![](images/arq.png)
