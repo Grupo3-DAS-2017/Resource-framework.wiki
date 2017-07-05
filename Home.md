@@ -5,7 +5,7 @@ o objetivo desse projeto é o apredizado de conceitos relacionados a framework, 
 
 ## Dependências
 
-Esse projeto se baseia em outros framework. São eles: 
+Esse projeto se baseia em outros framework. São eles:
 
 
 | Frameowork |               Link              | Função                                                                                                                                      |
@@ -18,9 +18,9 @@ Esse projeto se baseia em outros framework. São eles:
 
 ## Objetivo
 
-O principal objetivo desse projeto é o desenvolvimento de uma API RESTFull que de suporte à alocação de recursos 
+O principal objetivo desse projeto é o desenvolvimento de uma API RESTFull que de suporte à alocação de recursos
 por usuários. Dessa forma há a necessidade de desenvolver a capacidade de CRUD para usuários, recursos e alocação.
 
 ## Arquitetura
 
-
+![](./images/arq.jpg)
