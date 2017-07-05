@@ -23,4 +23,4 @@ por usuários. Dessa forma há a necessidade de desenvolver a capacidade de CRUD
 
 ## Arquitetura
 
-![](images/arq.png)
+![](https://github.com/Grupo3-DAS-2017/Resource-framework/blob/master/arq.png)
